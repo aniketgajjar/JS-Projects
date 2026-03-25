@@ -1,0 +1,93 @@
+/* ===== BASIC RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== LIGHT THEME ===== */
+:root {
+    --bg-color: #f4f6f8;
+    --card-color: #ffffff;
+    --text-color: #333;
+    --btn-color: #4CAF50;
+}
+
+/* ===== DARK THEME ===== */
+.dark {
+    --bg-color: #1e1e1e;
+    --card-color: #2a2a2a;
+    --text-color: #f1f1f1;
+    --btn-color: #00c853;
+}
+
+/* ===== BODY ===== */
+body {
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* ===== HEADER ===== */
+.header {
+    background: var(--card-color);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* ===== BUTTON ===== */
+button {
+    padding: 8px 12px;
+    border: none;
+    background: var(--btn-color);
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* ===== CARD ===== */
+.card {
+    background: var(--card-color);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* ===== PROFILE IMAGE ===== */
+.profile img {
+    width: 100px;
+    border-radius: 50%;
+    margin: 10px 0;
+}
+
+/* ===== INPUTS & TEXTAREA ===== */
+input, textarea {
+    width: 100%;
+    margin: 8px 0;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+/* ===== LIST ===== */
+ul {
+    list-style: none;
+}
+
+li {
+    margin: 6px 0;
+    padding: 6px;
+    background: rgba(0,0,0,0.05);
+    border-radius: 4px;
+}

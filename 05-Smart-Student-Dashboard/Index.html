@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Student Dashboard</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+        <h1>🎓 Smart Student Dashboard</h1>
+        <button id="themeBtn">🌙 Dark Mode</button>
+    </header>
+
+    <!-- ===== MAIN CONTAINER ===== -->
+    <div class="container">
+
+        <!-- ===== PROFILE SECTION ===== -->
+        <section class="card profile">
+            <h2>👤 Profile</h2>
+            <img src="Assets/Profile_img2.jpg.png" Profile Photo="">
+            <p><strong>Name:</strong> Aniket</p>
+            <p><strong>Course:</strong> BCA</p>
+            <p><strong>Skills:</strong> HTML, CSS, JavaScript</p>
+            <button>Edit Profile</button>
+        </section>
+
+        <!-- ===== TODO SECTION ===== -->
+        <section class="card todo">
+            <h2>✅ To-Do List</h2>
+            <input type="text" id="taskInput" placeholder="Enter task">
+            <button id="addTaskBtn">Add Task</button>
+            <ul id="taskList"></ul>
+        </section>
+
+        <!-- ===== NOTES SECTION ===== -->
+        <section class="card notes">
+            <h2>📝 Notes</h2>
+            <textarea id="noteInput" placeholder="Write your note..."></textarea>
+            <button id="saveNoteBtn">Save Note</button>
+            <div id="notesContainer"></div>
+        </section>
+
+        <!-- ===== EXPENSE TRACKER ===== -->
+        <section class="card expense">
+            <h2>💰 Expense Tracker</h2>
+            <input type="text" id="expenseText" placeholder="Description">
+            <input type="number" id="expenseAmount" placeholder="Amount">
+            <button id="addExpenseBtn">Add</button>
+            <h3>Total: ₹<span id="totalAmount">0</span></h3>
+            <ul id="expenseList"></ul>
+        </section>
+
+        <!-- ===== WEATHER SECTION ===== -->
+        <section class="card weather">
+            <h2>🌤️ Weather</h2>
+            <input type="text" id="cityInput" placeholder="Enter city">
+            <button id="getWeatherBtn">Get Weather</button>
+            <div id="weatherResult"></div>
+        </section>
+
+    </div>
+
+    <!-- ===== JAVASCRIPT FILES ===== -->
+    <script src="JS!/app.js"></script>
+    <script src="JS!/todo.js"></script>
+    <script src="JS!/notes.js"></script>
+    <script src="JS!/expense.js"></script>
+    <script src="JS!/weather.js"></script>
+
+</body>
+</html>
