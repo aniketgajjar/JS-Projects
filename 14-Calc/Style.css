@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins' sans-serif;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(45deg, #000000, #0000006b); 
+}
+
+.calculator {
+    border: 2px solid #717377;
+    padding: 20px;
+    border-radius: 16px;
+    /* background: transparent; */
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    box-shadow: 0px 5px 15px rgba(115, 120, 130, 0.5);
+    background-color: #71737700;
+}
+
+input {
+    width: 350px;
+    border: 2px solid gray;
+    padding: 25px;
+    background: transparent;
+    margin: 10px;
+    box-shadow: 0px 5px 50px rgba(85, 85, 85, 0.1);
+    font-size: 40px;
+    cursor: pointer;
+    text-align: right;
+    color: aliceblue;
+} 
+
+input::placeholder {
+    color: white;
+}
+
+button {
+    border: none;
+    width: 60px;
+    height: 60px;
+    margin: 10px;
+    border-radius: 50%;
+    background: transparent;
+    color: white;
+    font-size: 20px;
+    box-shadow: -8px -8px 15px rgba(250, 250, 250, 0.1);
+    cursor: pointer;
+}
+
+.equalBtn {
+    background-color: rgba(255, 166, 0, 0.2);
+}
+
+.operator {
+    background-color: rgba(0, 128, 0, 0.2);
+}
+
+.operatorBtn {
+    color: orange;
+}
+
+.operator-Btn {
+    background-color: rgba(128, 128, 128, 0.2);
+}

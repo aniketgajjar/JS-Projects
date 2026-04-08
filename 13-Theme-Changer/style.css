@@ -1,0 +1,14 @@
+body {
+  background-color: white;
+  color: black;
+}
+
+.dark {
+  background-color: black;
+  color: white;
+}
+
+.btn {
+  background-color: red;
+  color: white;
+}
