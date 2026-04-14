@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Windows Update Clone</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Segoe UI, sans-serif;
+      background: #f9f9f9;
+      color: #222;
+      display: flex;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 250px;
+      background: #f5f5f5;
+      padding: 15px;
+      border-right: 1px solid #ddd;
+      height: 100vh;
+    }
+
+    .sidebar h3 {
+      font-size: 14px;
+      font-weight: normal;
+      margin: 10px 0;
+      padding: 10px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .sidebar h3:hover {
+      background: #e6e6e6;
+    }
+
+    .active {
+      background: #e6f0ff;
+      color: #0047d6;
+    }
+
+    /* Main content */
+    .main {
+      flex: 1;
+      padding: 25px;
+    }
+
+    .header {
+      font-size: 26px;
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+
+    .status-box {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    .status-left h2 {
+      font-size: 20px;
+      margin: 0;
+      color: green;
+    }
+
+    .status-left p {
+      font-size: 14px;
+      color: #666;
+    }
+
+    .btn {
+      padding: 10px 16px;
+      background: #0047d6;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #003bb5;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 15px;
+      margin: 12px 0;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      background: #f1f1f1;
+    }
+
+    .related {
+      margin-top: 30px;
+      font-size: 14px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h3>🏠 Home</h3>
+    <h3>🖥️ System</h3>
+    <h3>🔊 Bluetooth & devices</h3>
+    <h3>🌐 Network & internet</h3>
+    <h3>🎨 Personalization</h3>
+    <h3>📦 Apps</h3>
+    <h3>👤 Accounts</h3>
+    <h3>⏰ Time & language</h3>
+    <h3>🎮 Gaming</h3>
+    <h3>♿ Accessibility</h3>
+    <h3>🔒 Privacy & security</h3>
+    <h3 class="active">🔄 Windows Update</h3>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+    <div class="header">Windows Update</div>
+
+    <div class="status-box">
+      <div class="status-left">
+        <h2>You're up to date ✔</h2>
+        <p>Last checked: Today, 09:07 PM</p>
+      </div>
+      <button class="btn" onclick="checkUpdates()">Check for updates</button>
+    </div>
+
+    <div class="card">Get the latest updates as soon as they're available</div>
+    <div class="card">Pause updates</div>
+    <div class="card">Update history</div>
+    <div class="card">Advanced options</div>
+    <div class="card">Windows Insider Program</div>
+
+    <div class="related">
+      <h3>Related support</h3>
+      <ul>
+        <li>Help with Windows Update</li>
+        <li>Uninstalling problematic updates</li>
+        <li>Pausing updates for convenience</li>
+        <li>Installing pending updates</li>
+      </ul>
+    </div>
+  </div>
+
+  <script>
+    function checkUpdates() {
+      alert("Checking for updates... ✅");
+    }
+  </script>
+</body>
+</html>
