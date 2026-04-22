@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f0f0;
+
+}
+
+h1 {
+    background-color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-style: oblique;
+}
+
+.container {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1);
+}
+
+.input-container {
+    display: flex;
+    gap: 20px;
+    background-color: #ffffff;
+    margin-bottom: 30px;
+}
+
+.input-container input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 7px;
+    font-size: 18px;
+}
+
+.input-container input[type="button"] {
+    padding: 20px 30px;
+    background-color: #4CAF50;
+    color: white;
+    border: 3px solid rgb(160, 160, 160);
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.input-container input[type="button"]:hover {
+    background-color: #377937;
+}
+
+.ToDOList {
+    list-style: none;
+    padding: 0;
+}
+
+.ToDOList li {
+    padding: 8px;
+    background-color: #f0f0f0;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    border-right: 10px solid #4CAF50;
+    transition: background-color 0.3s;
+}
+
+.ToDOList li:hover {
+    background-color: #e6ffe6;
+}
+
+.delete-btn {
+    margin-left: 15px;
+    background-color: transparent;
+    border: none;
+    color: red;
+    font-size: 20px;
+    cursor: pointer;
+}
