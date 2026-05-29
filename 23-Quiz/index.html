@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster - Interactive Quiz Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">QuizMaster</div>
+            <div class="subtitle">Test Your Knowledge</div>
+        </div>
+
+        <div class="welcome-screen" id="welcomeScreen">
+            <h2>Welcome to QuizMaster!</h2>
+            <p>Challenge yourself with our interactive quiz featuring multiple choice questions across various topics.</p>
+            <button class="start-btn" onclick="startQuiz()">Start Quiz</button>
+        </div>
+
+        <div class="quiz-container" id="quizContainer">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            
+            <div class="question-counter" id="questionCounter"></div>
+            <div class="timer" id="timer">Time: 30s</div>
+            
+            <div class="question-card">
+                <div class="question-text" id="questionText"></div>
+                <div class="options-container" id="optionsContainer"></div>
+            </div>
+            
+            <button class="next-btn" id="nextBtn" onclick="nextQuestion()">Next Question</button>
+            <div style="clear: both;"></div>
+        </div>
+
+        <div class="results-container" id="resultsContainer">
+            <h2>Quiz Complete!</h2>
+            <div class="score-circle">
+                <div class="score-text" id="scoreText">0%</div>
+            </div>
+            <div class="result-message" id="resultMessage"></div>
+            <button class="restart-btn" onclick="restartQuiz()">Take Quiz Again</button>
+        </div>
+    </div>
+
+   
+
+    <script src="script.js"></script>
+</body>
+</html>
